@@ -58,7 +58,7 @@ export const APPS = [
     children: true, // vhodné pro všechny věkové skupiny
 
     // Odkazy do obchodů – doplň po vydání
-    appStore: '',
+    appStore: 'https://apps.apple.com/app/id6838015892',
     googlePlay: '',
   },
 ];
